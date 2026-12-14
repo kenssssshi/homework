@@ -1,0 +1,24 @@
+table {
+  border-collapse: collapse;
+  border-spacing: 0;
+  font-family: sans-serif;
+  margin: 30px;
+}
+caption,
+th {
+  border: 1px solid black;
+  padding: 2px;
+  padding-left: 4px;
+}
+td {
+  border: 1px solid black;
+  padding: 2px;
+  padding-left: 4px;
+}
+caption {
+  border-bottom: 0;
+  font-weight: 600;
+}
+.red {
+  color: red;
+}
