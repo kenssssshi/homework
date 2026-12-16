@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <form class="form">
+      <fieldset class="form2">
+        <legend class="form3">Ваши личные данные</legend>
+        <label for="name" class="lable">
+          Ваше имя
+          <input
+            id="name"
+            class="input"
+            type="text"
+            placeholder="Имя"
+            required
+          />
+        </label>
+        <label for="age" class="lable">
+          Ваш возраст
+          <input
+            id="age"
+            class="input"
+            type="number"
+            placeholder="Возраст"
+            required
+          />
+        </label>
+        <label for="phone-number" class="lable">
+          Ваш номер телефона
+          <input
+            id="phone-number"
+            class="input"
+            inputmode="numeric"
+            type="number"
+            placeholder="Номер телефона"
+            required
+          />
+        </label>
+        <label for="email" class="lable">
+          Ваша почта
+          <input
+            id="email"
+            class="input"
+            inputmode="numeric"
+            type="number"
+            placeholder="Почта"
+            required
+          />
+        </label>
+      </fieldset>
+      <fieldset class="form2">
+        <label for="message" class="lable">Сообщение</label>
+        <textarea
+          name="message"
+          class="text"
+          id="message"
+          placeholder="Ваше сообщение"
+          required
+        ></textarea>
+        <label for="checkbox" class="lable"></label>
+        <input type="checkbox" class="checkbox" required /> Я принимаю правила
+      </fieldset>
+      <button class="button">Отправить</button>
+    </form>
+  </body>
+</html>
