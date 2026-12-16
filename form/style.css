@@ -5,7 +5,7 @@ body {
 .form {
   border: 1px solid black;
   border-radius: 5px;
-  max-width: 350px;
+  max-width: 300px;
   padding: 20px;
   margin: 15px;
 }
@@ -30,12 +30,15 @@ body {
 .input {
   border: 1px solid black;
   border-radius: 5px;
-  min-width: 150px;
+  min-width: 200px;
   padding: 3px;
   margin-bottom: 5px;
 }
 
 .text {
+  border: 1px solid black;
+  border-radius: 5px;
+  min-width: 200px;
   min-height: 30px;
   max-height: 200px;
   resize: vertical;
